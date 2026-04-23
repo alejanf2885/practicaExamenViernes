@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.7" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.7" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.14.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\Images\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Images\22ac4dc1-f8e2-4384-9b80-327511b2912c_img.jpeg" />
+    <None Include="wwwroot\Images\5419f0d5-ccf6-4438-bf6a-38bc96e546aa_img.jpeg" />
+    <None Include="wwwroot\Images\85d350ca-2583-4a78-a7f6-f1e5ec149b3d_img.jpeg" />
+    <None Include="wwwroot\Images\dc919040-80da-4026-9cb4-4d1f9c1f50d3_img.jpeg" />
+  </ItemGroup>
+
+</Project>

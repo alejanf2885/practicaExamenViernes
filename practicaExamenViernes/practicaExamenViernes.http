@@ -1,0 +1,6 @@
+@practicaExamenViernes_HostAddress = http://localhost:5137
+
+GET {{practicaExamenViernes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
