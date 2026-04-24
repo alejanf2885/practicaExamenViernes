@@ -92,5 +92,31 @@ namespace practicaExamenViernes.Helpers
 
             return $"/{carpeta}/{nombreArchivo}";
         }
+
+        //en wwwroot no
+        public async Task<string> GuardarFotoAsyncv2(
+            byte[] fotoBytes,
+            string nombreOriginal,
+            string carpeta
+        )
+        {
+            if (fotoBytes == null)
+                return null;
+
+            string nombreArchivo = Guid.NewGuid().ToString() + "_" + nombreOriginal;
+
+            // Apunta a la raíz del proyecto, no a wwwroot
+            string path = Path.Combine(
+                this.hostEnvironment.ContentRootPath,
+                carpeta,
+                nombreArchivo
+            );
+
+            // Asegurarse de que la carpeta existe
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+
+            await System.IO.File.WriteAllBytesAsync(path, fotoBytes);
+            return $"/{carpeta}/{nombreArchivo}";
+        }
     }
 }
